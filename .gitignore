@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+*.opendb
+*.sln.docstates
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+
+# Cache / temporary
+*.log
+*.cache
+*.intermediate
+*.tmp
+*.sdf
+
+# Executables
+*.exe
+
+# SFML DLLs (не обов'язково, але можна ігнорувати)
+*.dll
